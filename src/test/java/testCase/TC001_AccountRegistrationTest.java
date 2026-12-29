@@ -25,9 +25,13 @@ public class TC001_AccountRegistrationTest extends BaseClass{
 
 		
 		AccountRegistrationPage accreg=new AccountRegistrationPage(driver);
+<<<<<<< HEAD
 		
 		logger.info("Providing Details to Register");
 
+=======
+		logger.info("Registration page opened..");
+>>>>>>> b8f4eab4b387857d8b730cbfce05dd2293a728d3
 		accreg.setFirstname(randomeString());
 		accreg.setlname(randomeString());
 		accreg.setEmail(randomeString()+ "@gmail.com");
@@ -37,15 +41,27 @@ public class TC001_AccountRegistrationTest extends BaseClass{
 		accreg.setconfpassword(Password);
 		accreg.checkpolicy();
 		accreg.clickcontinuebtn();
+<<<<<<< HEAD
 		String conf=accreg.msgConfirmation();
 		
 		if (conf.equals("Your Account Has Been Created!"))
 		{
+=======
+		logger.info("Provided Details to Register..");
+		String conf=accreg.msgConfirmation();
+		if (conf.equals("Your Account Has Been Created!"))
+		{
+			logger.info("Account created..");
+>>>>>>> b8f4eab4b387857d8b730cbfce05dd2293a728d3
 			Assert.assertTrue(true);
 		}
 		else
 		{
+<<<<<<< HEAD
 			logger.error("Test Failed.....");
+=======
+			logger.error("Account creation failed");
+>>>>>>> b8f4eab4b387857d8b730cbfce05dd2293a728d3
 			Assert.assertTrue(false);
 		}
 		
@@ -54,7 +70,11 @@ public class TC001_AccountRegistrationTest extends BaseClass{
 		{
 			Assert.fail();
 		}
+<<<<<<< HEAD
 		logger.info("Registration Success");
+=======
+		logger.info("****Finished TC001_AccountRegistrationTest****");
+>>>>>>> b8f4eab4b387857d8b730cbfce05dd2293a728d3
 	}
 	
 }

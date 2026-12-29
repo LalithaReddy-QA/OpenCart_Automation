@@ -16,13 +16,19 @@ public class TC003_LoginDDT extends BaseClass{
 	{
 		try
 		{
+<<<<<<< HEAD
 		logger.info("*****Starting TC001_AccountRegistrationTest*****");
+=======
+		logger.info("*****Starting TC003_LoginDDT*****");
+		
+>>>>>>> b8f4eab4b387857d8b730cbfce05dd2293a728d3
 		HomePage hp=new HomePage(driver);
 		hp.clickMyAcc();
 		logger.info("clicked on My account");
 		hp.clickLogin();
 		logger.info("clicked on login button");
 		
+<<<<<<< HEAD
 		LoginPage lp=new LoginPage(driver);
 		
 		lp.setEmail(Email);
@@ -30,6 +36,17 @@ public class TC003_LoginDDT extends BaseClass{
 		lp.clickloginbtn();
 		
 		DashboardPage dp=new DashboardPage(driver);
+=======
+		LoginPage lp=new LoginPage(driver);	
+		logger.info("login Page opened");
+		lp.setEmail(Email);
+		lp.setpassword(pwd);
+		lp.clickloginbtn();
+		logger.info("login Success");
+
+		DashboardPage dp=new DashboardPage(driver);
+		logger.info("Dashboard page opened");
+>>>>>>> b8f4eab4b387857d8b730cbfce05dd2293a728d3
         boolean targetpage = dp.ismyaccountDisplayed();
         
         if(exprslt.equalsIgnoreCase("Valid"))
@@ -62,7 +79,11 @@ public class TC003_LoginDDT extends BaseClass{
         {
         	Assert.fail();
         }
+<<<<<<< HEAD
         	
+=======
+		logger.info("*****Finished TC003_LoginDDT*****");
+>>>>>>> b8f4eab4b387857d8b730cbfce05dd2293a728d3
 	}
 	
 }

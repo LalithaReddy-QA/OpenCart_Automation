@@ -8,6 +8,7 @@
     <parameter name="os" value="Window"/>
     <parameter name="browser" value="chrome"/>
     <classes>
+<<<<<<< HEAD
       <class name="testCase.TC001_AccountRegistrationTest">
         <methods>
           <include name="teardown"/>
@@ -15,6 +16,15 @@
           <include name="setup"/>
         </methods>
       </class> <!-- testCase.TC001_AccountRegistrationTest -->
+=======
+      <class name="testCase.TC003_LoginDDT">
+        <methods>
+          <include name="teardown"/>
+          <include name="Verify_loginDDT" invocation-numbers="0"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- testCase.TC003_LoginDDT -->
+>>>>>>> b8f4eab4b387857d8b730cbfce05dd2293a728d3
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [master Suite] -->

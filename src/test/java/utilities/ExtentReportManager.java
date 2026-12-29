@@ -4,7 +4,10 @@ import java.awt.Desktop;
 import java.io.File;
 import java.io.IOException;
 //import java.net.URL;
+<<<<<<< HEAD
 import java.net.URL;
+=======
+>>>>>>> b8f4eab4b387857d8b730cbfce05dd2293a728d3
 
 //Extent report 5.x...//version
 
@@ -12,9 +15,12 @@ import java.text.SimpleDateFormat;
 import java.util.Date;
 import java.util.List;
 
+<<<<<<< HEAD
 import org.apache.commons.mail.DefaultAuthenticator;
 import org.apache.commons.mail.ImageHtmlEmail;
 import org.apache.commons.mail.resolver.DataSourceUrlResolver;
+=======
+>>>>>>> b8f4eab4b387857d8b730cbfce05dd2293a728d3
 import org.testng.ITestContext;
 import org.testng.ITestListener;
 import org.testng.ITestResult;

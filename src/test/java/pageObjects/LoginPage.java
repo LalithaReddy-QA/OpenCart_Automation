@@ -22,6 +22,12 @@ public class LoginPage extends BasePage{
 	@FindBy(xpath= "//input[@value='Login']")
 	WebElement Loginbtn;
 	
+<<<<<<< HEAD
+=======
+	@FindBy(xpath= "//div[@class='form-group']//a[normalize-space()='Forgotten Password']")
+	WebElement forgotpassword;
+	
+>>>>>>> b8f4eab4b387857d8b730cbfce05dd2293a728d3
 	public void setEmail(String email)
 	{
 		lnkEmail.sendKeys(email);
@@ -36,4 +42,12 @@ public class LoginPage extends BasePage{
 	{
 		Loginbtn.click();
 	}
+<<<<<<< HEAD
+=======
+	
+	public void clickforgotpassword()
+	{
+		forgotpassword.click();
+	}
+>>>>>>> b8f4eab4b387857d8b730cbfce05dd2293a728d3
 }

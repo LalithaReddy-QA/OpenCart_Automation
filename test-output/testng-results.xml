@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<<<<<<< HEAD
 <testng-results ignored="0" total="2" passed="1" failed="0" skipped="1">
   <reporter-output>
   </reporter-output>
@@ -16,6 +17,17 @@
     <test started-at="2026-10-25T20:01:45 IST" name="chrometest" finished-at="2026-10-25T20:01:54 IST" duration-ms="9267">
       <class name="testCase.TC001_AccountRegistrationTest">
         <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCase.TC001_AccountRegistrationTest@57ac5227]" started-at="2026-10-25T20:01:45 IST" name="setup" finished-at="2026-10-25T20:01:50 IST" duration-ms="4866" status="PASS">
+=======
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-10-31T23:23:52 IST" name="master Suite" finished-at="2026-10-31T23:24:15 IST" duration-ms="23183">
+    <groups>
+    </groups>
+    <test started-at="2026-10-31T23:23:52 IST" name="Test" finished-at="2026-10-31T23:24:15 IST" duration-ms="23183">
+      <class name="testCase.TC010_AddingAffiliateacc">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCase.TC010_AddingAffiliateacc@e98770d]" started-at="2026-10-31T23:23:53 IST" name="setup" finished-at="2026-10-31T23:24:03 IST" duration-ms="10716" status="PASS">
+>>>>>>> b8f4eab4b387857d8b730cbfce05dd2293a728d3
           <params>
             <param index="0">
               <value>
@@ -31,6 +43,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
+<<<<<<< HEAD
         <test-method signature="verify_account_registration()[pri:0, instance:testCase.TC001_AccountRegistrationTest@57ac5227]" started-at="2026-10-25T20:01:50 IST" name="verify_account_registration" finished-at="2026-10-25T20:01:54 IST" duration-ms="3703" status="PASS">
           <reporter-output>
           </reporter-output>
@@ -182,4 +195,17 @@ at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTas
       </class> <!-- testCase.TC001_AccountRegistrationTest -->
     </test> <!-- edgetest -->
   </suite> <!-- Suite -->
+=======
+        <test-method signature="Verify_Affiliateaccount()[pri:0, instance:testCase.TC010_AddingAffiliateacc@e98770d]" started-at="2026-10-31T23:24:03 IST" name="Verify_Affiliateaccount" finished-at="2026-10-31T23:24:14 IST" duration-ms="10859" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Verify_Affiliateaccount -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCase.TC010_AddingAffiliateacc@e98770d]" started-at="2026-10-31T23:24:14 IST" name="teardown" finished-at="2026-10-31T23:24:15 IST" duration-ms="962" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCase.TC010_AddingAffiliateacc -->
+    </test> <!-- Test -->
+  </suite> <!-- master Suite -->
+>>>>>>> b8f4eab4b387857d8b730cbfce05dd2293a728d3
 </testng-results>

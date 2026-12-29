@@ -127,6 +127,15 @@ public class BaseClass {
 			return generatedNumber;
 		}
 		
+<<<<<<< HEAD
+=======
+		public String randomSixDigitNumber()
+		{
+		    String generatedNumber = RandomStringUtils.randomNumeric(6);
+		    return generatedNumber;
+		}
+		
+>>>>>>> b8f4eab4b387857d8b730cbfce05dd2293a728d3
 		public String randomeAlphaNumeric()
 		{
 			String generatedString=RandomStringUtils.randomAlphabetic(5);
