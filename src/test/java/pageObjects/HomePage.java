@@ -20,6 +20,15 @@ public class HomePage extends BasePage {
     
     @FindBy(xpath = "//a[normalize-space()='Login']")
     WebElement lnkLogin;
+    
+    @FindBy(xpath = "//a[normalize-space()='Contact Us']")
+    WebElement lnkContactUs;
+    
+    @FindBy(xpath = "//a[normalize-space()='Specials']")
+    WebElement lnkSpecialOffers;
+    
+    @FindBy(xpath = "//a[normalize-space()='Transactions']")
+    WebElement lnkTransactions;
 
     public void clickMyAcc() {
         lnkMyAcc.click();
@@ -32,5 +41,17 @@ public class HomePage extends BasePage {
     public void clickLogin() {
     	lnkLogin.click();
     }
+    
+    public void clickContactUs() {
+		lnkContactUs.click();
+	}
+    
+    public void clickSpecialOffers() {
+		lnkSpecialOffers.click();
+	}
+    
+    public void clickTransactions() {
+		lnkTransactions.click();
+	}
 }
 

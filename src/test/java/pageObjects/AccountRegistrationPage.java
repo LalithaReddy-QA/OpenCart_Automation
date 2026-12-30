@@ -75,5 +75,7 @@ public class AccountRegistrationPage extends BasePage {
     public String msgConfirmation() {
         return msgConfirmation.getText();
     }
+    
+    
 }
 
