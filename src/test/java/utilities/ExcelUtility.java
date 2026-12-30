@@ -33,22 +33,22 @@ public class ExcelUtility {
 		
 	public int getRowCount(String sheetName) throws IOException 
 	{
-		fi=new FileInputStream(path);
-		workbook=new XSSFWorkbook(fi);
-		sheet=workbook.getSheet(sheetName);
-		int rowcount=sheet.getLastRowNum();
-		workbook.close();
+		fi=new FileInputStream(path); //Opens your Excel file using the path stored in your constructor.
+		workbook=new XSSFWorkbook(fi); //Loads the Excel file into the workbook object.
+		sheet=workbook.getSheet(sheetName); //Gets the particular sheet from the workbook.
+		int rowcount=sheet.getLastRowNum(); //returns the index of the last row.
+		workbook.close(); //We close the workbook and input stream after completing the reading operation.
 		fi.close();
-		return rowcount;		
+		return rowcount; //Returns the row count value to the calling method.
 	}
 	
 	public int getCellCount(String sheetName,int rownum) throws IOException
 	{
-		fi=new FileInputStream(path);
+		fi=new FileInputStream(path); 
 		workbook=new XSSFWorkbook(fi);
 		sheet=workbook.getSheet(sheetName);
 		row=sheet.getRow(rownum);
-		int cellcount=row.getLastCellNum();
+		int cellcount=row.getLastCellNum(); //This gets the last cell index plus one for a typical contiguous row.
 		workbook.close();
 		fi.close();
 		return cellcount;
@@ -151,3 +151,18 @@ public class ExcelUtility {
 	}
 	
 }
+
+/*
+Import	              Purpose
+FileInputStream	      Read Excel file
+FileOutputStream	  Write/save Excel file
+IOException	          Handle file operation exceptions
+XSSFWorkbook	      Excel workbook
+XSSFSheet	          Excel sheet
+XSSFRow	              Excel row
+XSSFCell	          Excel cell
+CellStyle			  Cell formatting
+IndexedColors		  Select predefined colors
+FillPatternType		  Define cell fill pattern
+DataFormatter		  Convert cell values to formatted Strings
+*/

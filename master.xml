@@ -8,24 +8,23 @@
   <parameter name="os" value="Window"/>
   <parameter name="browser" value="chrome"/>
     <classes>
-<<<<<<< HEAD
-      <class name="testCase.TC001_AccountRegistrationTest"/>
-	  <!-- <class name="testCase.TC002_LoginTest"/> -->
-	  <!-- <class name="testCase.TC003_LoginDDT"/> -->
-=======
        <class name="testCase.TC001_AccountRegistrationTest"/> 
 	  <class name="testCase.TC002_LoginTest"/> 
 	  <!-- <class name="testCase.TC003_LoginDDT"/> -->
-	  <class name="testCase.TC004_Search"/>
-	  <class name="testCase.TC005_ForgotPassword"/> 
-	  <class name="testCase.TC006_ProductAvailability"/> 
-	  <class name="testCase.TC007_Wishlist"/> 
-	  <class name="testCase.TC008_Currency"/> 
-	  <class name="testCase.TC009_AddingAddress"/>
-	  <class name="testCase.TC010_AddingAffiliateacc"/>
+	  <!--<class name="testCase.TC004_Search"/>-->
+	  <!--<class name="testCase.TC005_ForgotPassword"/> -->
+	  <!--<class name="testCase.TC006_ProductAvailability"/> -->
+	  <!--<class name="testCase.TC007_Wishlist"/> -->
+	  <!--<class name="testCase.TC008_Currency"/> -->
+	  <!--<class name="testCase.TC009_AddingAddress"/>-->
+	  <!--<class name="testCase.TC010_AddingAffiliateacc"/>-->
+	   <!--<class name="testCase.TC0011_AddCart"/>-->
+	  <!--<class name="testCase.TC012_ContactUs"/>-->
+	  <!--<class name="testCase.TC013_Newsletter"/>-->
+	  <!-- <class name="testCase.TC014_Returns"/>-->
+	  <!--<class name="testCase.TC015_Specialoffer"/>-->
+	  <class name="testCase.TC016_Transaction"/>
 
-	  
->>>>>>> b8f4eab4b387857d8b730cbfce05dd2293a728d3
-	</classes>
+	 	</classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
