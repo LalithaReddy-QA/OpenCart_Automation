@@ -29,6 +29,18 @@ public class HomePage extends BasePage {
     
     @FindBy(xpath = "//a[normalize-space()='Transactions']")
     WebElement lnkTransactions;
+    
+    @FindBy(xpath = "//a[normalize-space()='Gift Certificates']")	
+    WebElement lnkGiftCertificates;
+    
+    @FindBy(xpath = "//a[@class='list-group-item'][normalize-space()='Recurring payments']")
+    WebElement lnkRecurringPayment;
+    
+    @FindBy(xpath = "//a[normalize-space()='Reward Points']")
+    WebElement lnkRewardPoints;
+    
+    @FindBy(xpath = "(//a[@class='list-group-item'][normalize-space()='Downloads'])[1]")
+    WebElement lnkDownloads;
 
     public void clickMyAcc() {
         lnkMyAcc.click();
@@ -53,5 +65,21 @@ public class HomePage extends BasePage {
     public void clickTransactions() {
 		lnkTransactions.click();
 	}
+    
+    public void clickGiftCertificates() {
+		lnkGiftCertificates.click();
+	}
+    
+    public void clickRecurringPayment() {
+    	lnkRecurringPayment.click();
+    }
+    
+    public void clickRewardPoints() {
+		lnkRewardPoints.click();
+	}
+    
+    public void clickDownloads() {
+    	lnkDownloads.click();
+    }
 }
 

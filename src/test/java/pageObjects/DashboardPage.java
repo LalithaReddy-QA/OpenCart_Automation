@@ -34,8 +34,10 @@ public class DashboardPage extends BasePage {
 
     public boolean ismyaccountDisplayed() {
         try {
-            return MsgHeading.isDisplayed();
-        } catch (Exception e) {
+            WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+            return wait.until(ExpectedConditions.visibilityOf(MsgHeading)).isDisplayed();
+        }
+        catch (Exception e) {
             System.out.println("My Account element not found: " + e.getMessage());
             return false;
         }
@@ -56,9 +58,9 @@ public class DashboardPage extends BasePage {
     public boolean displayedsuccessmessage() {
         try {
             WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-            wait.until(ExpectedConditions.visibilityOf(successmsg));
-            return true;
-        } catch (Exception e) {
+            return wait.until(ExpectedConditions.visibilityOf(successmsg)).isDisplayed();
+        }
+        catch (Exception e) {
             return false;
         }
     }

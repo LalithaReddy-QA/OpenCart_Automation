@@ -11,6 +11,7 @@ import java.net.URL;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.Properties;
+import java.util.Random;
 
 import org.apache.commons.lang3.RandomStringUtils;
 import org.apache.logging.log4j.LogManager;
@@ -128,15 +129,22 @@ public class BaseClass {
         return generatedNumber;
     }
 
-    public String randomSixDigitNumber() {
-        String generatedNumber = RandomStringUtils.randomNumeric(6);
-        return generatedNumber;
-    }
+//    public String randomSixDigitNumber() {
+//        String generatedNumber = RandomStringUtils.randomNumeric(6);
+//        return generatedNumber;
+//    }
 
     public String randomeAlphaNumeric() {
         String generatedString = RandomStringUtils.randomAlphabetic(5);
         String generatedNumber = RandomStringUtils.randomNumeric(5);
         return (generatedString + "@" + generatedNumber);
+    }
+    
+    public String randomSixDigitNumber()
+    {
+        Random rand = new Random();
+        int number = rand.nextInt(900000) + 100000;
+        return String.valueOf(number);
     }
 
     public String captureScreen(String tname) {

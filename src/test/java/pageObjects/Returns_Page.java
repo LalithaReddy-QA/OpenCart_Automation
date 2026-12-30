@@ -7,8 +7,8 @@ import org.openqa.selenium.support.PageFactory;
 
 import testBase.BaseClass;
 
-public class Returns_Page extends BaseClass {
-		public Returns_Page(WebDriver driver)
+public class Returns_Page extends BaseClass{
+public Returns_Page(WebDriver driver)
 		{
 			this.driver=driver;
 			PageFactory.initElements(driver, this);

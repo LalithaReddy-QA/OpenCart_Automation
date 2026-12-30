@@ -4,13 +4,11 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
-public class ContactUS 
+public class ContactUS extends BasePage
 {
-	WebDriver driver;
-	public ContactUS(WebDriver driver)
-	{
-		this.driver=driver;
-		PageFactory.initElements(driver,this);
+	public ContactUS(WebDriver driver) {
+		super(driver);
+		PageFactory.initElements(driver, this);	
 	}
 	
 @FindBy(xpath="//input[@id='input-name']")
