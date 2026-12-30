@@ -8,8 +8,8 @@
   <parameter name="os" value="Window"/>
   <parameter name="browser" value="chrome"/>
     <classes>
-       <!-- <class name="testCase.TC001_AccountRegistrationTest"/> -->
-	  <!-- <class name="testCase.TC002_LoginTest"/> -->
+       <class name="testCase.TC001_AccountRegistrationTest"/> 
+	  <class name="testCase.TC002_LoginTest"/> 
 	  <!-- <class name="testCase.TC003_LoginDDT"/> -->
 	  <!--<class name="testCase.TC004_Search"/>-->
 	  <!--<class name="testCase.TC005_ForgotPassword"/> -->
@@ -25,7 +25,6 @@
 	  <!--<class name="testCase.TC015_Specialoffer"/>-->
 	  <class name="testCase.TC016_Transaction"/>
 
-	  
-	</classes>
+	 	</classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->

@@ -1,4 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<<<<<<< HEAD
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-10-27T22:21:26 IST" name="master Suite" finished-at="2026-10-27T22:21:35 IST" duration-ms="8305">
+    <groups>
+      <group name="Master">
+        <method signature="TC001_AccountRegistrationTest.verify_account_registration()[pri:0, instance:testCase.TC001_AccountRegistrationTest@2d1dee39]" name="verify_account_registration" class="testCase.TC001_AccountRegistrationTest"/>
+      </group> <!-- Master -->
+      <group name="Regression">
+        <method signature="TC001_AccountRegistrationTest.verify_account_registration()[pri:0, instance:testCase.TC001_AccountRegistrationTest@2d1dee39]" name="verify_account_registration" class="testCase.TC001_AccountRegistrationTest"/>
+      </group> <!-- Regression -->
+    </groups>
+    <test started-at="2026-10-27T22:21:26 IST" name="Test" finished-at="2026-10-27T22:21:35 IST" duration-ms="8305">
+      <class name="testCase.TC001_AccountRegistrationTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCase.TC001_AccountRegistrationTest@2d1dee39]" started-at="2026-10-27T22:21:27 IST" name="setup" finished-at="2026-10-27T22:21:31 IST" duration-ms="3928" status="PASS">
+=======
 <testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
@@ -22,6 +39,7 @@
     <test started-at="2026-10-31T23:27:41 IST" name="Test" finished-at="2026-10-31T23:30:08 IST" duration-ms="146658">
       <class name="testCase.TC004_Search">
         <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCase.TC004_Search@299321e2]" started-at="2026-10-31T23:28:11 IST" name="setup" finished-at="2026-10-31T23:28:20 IST" duration-ms="9039" status="PASS">
+>>>>>>> b8f4eab4b387857d8b730cbfce05dd2293a728d3
           <params>
             <param index="0">
               <value>
@@ -37,6 +55,13 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
+<<<<<<< HEAD
+        <test-method signature="verify_account_registration()[pri:0, instance:testCase.TC001_AccountRegistrationTest@2d1dee39]" started-at="2026-10-27T22:21:31 IST" name="verify_account_registration" finished-at="2026-10-27T22:21:34 IST" duration-ms="3488" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_registration -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCase.TC001_AccountRegistrationTest@2d1dee39]" started-at="2026-10-27T22:21:34 IST" name="teardown" finished-at="2026-10-27T22:21:35 IST" duration-ms="503" status="PASS">
+=======
         <test-method signature="Verify_Search()[pri:0, instance:testCase.TC004_Search@299321e2]" started-at="2026-10-31T23:28:20 IST" name="Verify_Search" finished-at="2026-10-31T23:28:34 IST" duration-ms="13863" status="PASS">
           <reporter-output>
           </reporter-output>
@@ -250,6 +275,7 @@
           </reporter-output>
         </test-method> <!-- verify_account_registration -->
         <test-method is-config="true" signature="teardown()[pri:0, instance:testCase.TC001_AccountRegistrationTest@45815ffc]" started-at="2026-10-31T23:28:02 IST" name="teardown" finished-at="2026-10-31T23:28:02 IST" duration-ms="764" status="PASS">
+>>>>>>> b8f4eab4b387857d8b730cbfce05dd2293a728d3
           <reporter-output>
           </reporter-output>
         </test-method> <!-- teardown -->

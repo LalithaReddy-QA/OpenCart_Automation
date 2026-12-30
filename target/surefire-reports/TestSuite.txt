@@ -1,4 +1,8 @@
 -------------------------------------------------------------------------------
 Test set: TestSuite
 -------------------------------------------------------------------------------
+<<<<<<< HEAD
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.82 s -- in TestSuite
+=======
 Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 150.7 s -- in TestSuite
+>>>>>>> b8f4eab4b387857d8b730cbfce05dd2293a728d3

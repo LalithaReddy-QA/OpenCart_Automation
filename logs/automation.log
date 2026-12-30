@@ -1,3 +1,6 @@
+<<<<<<< HEAD
+22:21:34.679 [main] INFO  testCase.TC001_AccountRegistrationTest - Registration Success
+=======
 23:29:22.022 [main] INFO  testCase.TC008_Currency - Dollar currency applied..
 23:29:22.034 [main] INFO  testCase.TC008_Currency - ****Finished TC008_Currency****
 23:29:27.852 [main] INFO  testCase.TC009_AddingAddress - ****Started TC009_AddingAddress****
@@ -26,3 +29,4 @@
 23:30:04.988 [main] INFO  testCase.TC010_AddingAffiliateacc - clicked on affiliate account...
 23:30:06.903 [main] INFO  testCase.TC010_AddingAffiliateacc - Affiliate success message status: true
 23:30:06.903 [main] INFO  testCase.TC010_AddingAffiliateacc - Affiliate account added successfully
+>>>>>>> b8f4eab4b387857d8b730cbfce05dd2293a728d3
