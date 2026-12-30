@@ -1,0 +1,14 @@
+# Compiled Java files
+target/
+
+# TestNG reports
+test-output/
+
+# Execution logs
+logs/
+
+# Extent reports
+reports/
+
+# Screenshots
+screenshots/
